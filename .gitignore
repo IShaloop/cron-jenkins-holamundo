@@ -1,0 +1,8 @@
+*.class
+bin/
+out/
+target/
+*.log
+*.tmp
+.vscode/
+.idea/
